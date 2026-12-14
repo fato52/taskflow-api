@@ -1,0 +1,101 @@
+{
+  "lastId": 8,
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Veritabanı şemasını tasarla",
+      "description": "Görev, proje ve çalışan veri modellerini belirle; alanları ve ilişkileri dokümante et.",
+      "status": "completed",
+      "priority": "high",
+      "assignee": "Mehmet",
+      "project": "TaskFlow API",
+      "dueDate": "2026-12-05",
+      "createdAt": "2026-12-01T09:00:00.000Z",
+      "updatedAt": "2026-12-04T15:20:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Express projesini kur",
+      "description": "Node.js backend projesini oluştur, Express kurulumunu yap ve klasör yapısını hazırla.",
+      "status": "completed",
+      "priority": "high",
+      "assignee": "Musa",
+      "project": "TaskFlow API",
+      "dueDate": "2026-12-06",
+      "createdAt": "2026-12-01T09:30:00.000Z",
+      "updatedAt": "2026-12-05T11:45:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Görev CRUD endpoint'lerini geliştir",
+      "description": "Backend tarafında görev ekleme, listeleme, detay, güncelleme ve silme uçlarını yaz.",
+      "status": "in-progress",
+      "priority": "high",
+      "assignee": "Musa",
+      "project": "TaskFlow API",
+      "dueDate": "2026-12-15",
+      "createdAt": "2026-12-05T10:00:00.000Z",
+      "updatedAt": "2026-12-09T14:10:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Logger middleware yaz",
+      "description": "Tüm isteklerin method, endpoint ve zaman damgasını log dosyasına kaydeden middleware.",
+      "status": "in-progress",
+      "priority": "medium",
+      "assignee": "Ayşe",
+      "project": "TaskFlow API",
+      "dueDate": "2026-12-14",
+      "createdAt": "2026-12-06T08:15:00.000Z",
+      "updatedAt": "2026-12-10T09:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Postman test koleksiyonunu hazırla",
+      "description": "Tüm CRUD uçları için Postman istekleri ve otomatik test senaryoları oluştur.",
+      "status": "pending",
+      "priority": "medium",
+      "assignee": "Zeynep",
+      "project": "TaskFlow API",
+      "dueDate": "2026-12-16",
+      "createdAt": "2026-12-07T13:40:00.000Z",
+      "updatedAt": "2026-12-07T13:40:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Mobil giriş ekranını tasarla",
+      "description": "Mobil uygulama için giriş ve kayıt ekranlarının arayüz tasarımını hazırla.",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "Can",
+      "project": "Mobil Uygulama",
+      "dueDate": "2026-12-20",
+      "createdAt": "2026-12-08T10:05:00.000Z",
+      "updatedAt": "2026-12-08T10:05:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Müşteri toplantısı sunumunu hazırla",
+      "description": "Kurumsal web sitesi projesinin ilerleme durumunu anlatan sunumu hazırla.",
+      "status": "pending",
+      "priority": "high",
+      "assignee": "Ayşe",
+      "project": "Kurumsal Web Sitesi",
+      "dueDate": "2026-12-10",
+      "createdAt": "2026-12-08T16:30:00.000Z",
+      "updatedAt": "2026-12-08T16:30:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "API dokümantasyonunu yaz",
+      "description": "Her endpoint için açıklama, örnek istek ve örnek yanıtları içeren dokümanı hazırla.",
+      "status": "pending",
+      "priority": "low",
+      "assignee": "Zeynep",
+      "project": "TaskFlow API",
+      "dueDate": null,
+      "createdAt": "2026-12-09T09:20:00.000Z",
+      "updatedAt": "2026-12-09T09:20:00.000Z"
+    }
+  ]
+}
